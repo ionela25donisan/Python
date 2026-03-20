@@ -148,11 +148,28 @@
 # Scrieți o funcție care normalizează datele dintr-o listă într-un interval [0,1].
 # Funcția trebuie să accepte o listă de numere și să returneze lista normalizată.
 # Testați funcția pe un set de date aleator.
-def normalize_data(data):
-    min_val = min(data)
-    max_val = max(data)
-    return [(x - min_val) / (max_val - min_val) for x in data]
-# Testare funcție
-data = [10, 20, 30, 40, 50]
-normalized_data = normalize_data(data)
-print(normalized_data)
+# def normalize_data(data):
+#     min_val = min(data)
+#     max_val = max(data)
+#     return [(x - min_val) / (max_val - min_val) for x in data]
+# # Testare funcție
+# data = [10, 20, 30, 40, 50]
+# normalized_data = normalize_data(data)
+# print(normalized_data)
+
+
+
+#          ////sortez o lista de tupluri dupa al doilea element
+# a = [(0, 2), (4, 3), (9, 9), (10, -1)]
+# sorted_a = sorted(a, key=lambda x: x[1])
+# print(sorted_a)
+
+
+              #///filtrez numerele pare și impare dintr-o listă folosind funcția filter și lambda
+# orig_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+# even_list = list(filter(lambda x: x % 2 == 0, orig_list))
+# odd_list = list(filter(lambda x: x % 2 != 0, orig_list))
+# print("Numere pare:", even_list)
+# print("Numere impare:", odd_list)
+#//////////////////////////////////////////////////////////////////////////
+#toate exercitiile facute aici sunt din indrumarul de laborator pagina 21-22 posibil si 23)
